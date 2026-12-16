@@ -22,6 +22,7 @@ Transform your daily routine with the ancient power of Om chanting and sacred ma
     <div class="text">
       <p>A minimalist Apple Watch app designed for daily Om chanting and sacred mantra practice. Follow the time-honored 108 Sacred Count tradition with gentle haptic guidance and comprehensive progress tracking.</p>
       <a href="https://apps.apple.com/us/app/chantflow-daily-om-practice/id6633438828" class="app-store-link">Download on App Store →</a>
+      <p><a href="/chantflow/privacy/">Privacy Policy</a></p>
     </div>
   </div>
 </div>
