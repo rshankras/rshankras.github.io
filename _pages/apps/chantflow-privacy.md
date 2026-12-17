@@ -30,8 +30,9 @@ Your counts, streaks, challenges and settings are stored on your iPhone and your
 
 The Feedback & Ideas board in Settings (iPhone) lets you suggest ideas, vote and comment.
 
-- **It is public.** Posts and comments become public issues on GitHub, in the ChantFlow repository. Anyone can read them. Please leave out your name, email, health details and anything else personal.
-- **No account is needed.** To count votes once per person, ChantFlow creates a random device ID and keeps it in your iPhone's Keychain. It is linked to your posts, comments and votes on the board and is used for the board only. Your app version, system version and device type (for example "iPhone") are sent with a post, to help the developer reproduce problems.
+- **Other people can read it.** Posts and comments appear on the board for everyone who uses it, so treat them as public. Please leave out your name, email, health details and anything else personal.
+- **Where it is stored.** Posts and comments are sent through a small server run by the developer on Cloudflare and kept in the developer's private project on GitHub.
+- **No account is needed.** To count votes once per person, ChantFlow creates a random device ID and keeps it in your iPhone's Keychain. It is linked to your posts, comments and votes on the board and is used for the board only. Your app version, system version and device type (for example "iPhone") are sent with a post, to help the developer reproduce problems. A comment also carries the first eight characters of the device ID, which other people may see.
 - **Reporting.** If a post is offensive, tap Report. It is hidden on your device straight away and flagged to the developer, who reviews reported posts within a day.
 
 ## Analytics
