@@ -35,14 +35,15 @@ The Feedback & Ideas board in Settings (iPhone) lets you suggest ideas, vote and
 - **No account is needed.** To count votes once per person, ChantFlow creates a random device ID and keeps it in your iPhone's Keychain. It is linked to your posts, comments and votes on the board and is used for the board only. Your app version, system version and device type (for example "iPhone") are sent with a post, to help the developer reproduce problems. A comment also carries the first eight characters of the device ID, which other people may see.
 - **Reporting.** If a post is offensive, tap Report. It is hidden on your device straight away and flagged to the developer, who reviews reported posts within a day.
 
-## Analytics
+## Analytics and Crash Reports
 
-ChantFlow uses two analytics services to learn which features are used and where the app has problems:
+ChantFlow uses these services to learn which features are used and where the app has problems:
 
 - **TelemetryDeck** (iPhone and Watch), a privacy-focused service. [TelemetryDeck Privacy Policy](https://telemetrydeck.com/privacy/)
 - **Google Firebase Analytics** (iPhone only). [Firebase Privacy Information](https://firebase.google.com/support/privacy)
+- **Google Firebase Crashlytics** (iPhone only). If the app crashes, it sends a report with the technical state of the app and device at that moment.
 
-They receive usage events, such as which screens are opened or that a session was completed, with basic device information such as app version, system version and device model. They do not receive your Health measurements, your name, your email or your Apple ID. ChantFlow does not track you across other companies' apps and websites, and does not ask for permission to do so.
+The analytics services receive usage events, such as which screens are opened or that a session was completed, with basic device information such as app version, system version and device model. Firebase recognises an installation of the app by a random ID, not by who you are. None of these services is sent your Health measurements, your name, your email or your Apple ID. ChantFlow does not track you across other companies' apps and websites, and does not ask for permission to do so.
 
 ## Purchases
 
